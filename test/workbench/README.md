@@ -30,5 +30,5 @@ this package's bundles in it.
 
 ## Not here
 
-Splectral's pages served, the docs read through the command line: the
+SPLectral's pages served, the docs read through the command line: the
 `haicc` command's end to end, `base-linux-haicc`'s `test/splectral.sh`.

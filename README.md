@@ -1,6 +1,6 @@
 # base-solution-workbench
 
-The workbench, a solution: the local manager, its docs mrepo and Splectral below it, in service by one deploy.
+The workbench, a solution: the local manager, its docs mrepo and SPLectral below it, in service by one deploy.
 
 A development and testing environment; a solution, the mrepos an install
 is made of. Deployed as any mrepo is, named by the segment it is
@@ -41,11 +41,11 @@ haicc . boot/deploy workbench haiccing/base-solution-workbench
 ```
 
 The deploy starts its runtime and waits for its `commission`: the docs
-mrepo deployed at `workbench/docs` and Splectral
+mrepo deployed at `workbench/docs` and SPLectral
 at `workbench/splectral` (their unique URIs `local/docs`,
 `local/splectral`, placed in the install's registry, `<work>/mrepos/`,
 and linked in the workbench: forward visibility), each in service by
-its own commission; then the help viewer installed in its Splectral
+its own commission; then the help viewer installed in its SPLectral
 (`workbench/splectral/help`), in service: the workbench's help view, the
 docs mrepo found by its unique URI, `local/docs`; then the workbench
 initialised and started. The deploy answers once all of it is

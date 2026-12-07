@@ -11,7 +11,7 @@ then against the packages, read from the sources.
 - **Its list**: the haicc component's packages (it fulfils the host's
   role), the solution last.
 - **Its hooks, file by file, line by line**: its `commission` (its
-  components deployed, the help viewer installed in its Splectral and in
+  components deployed, the help viewer installed in its SPLectral and in
   service, its service initialised and started), its `decommission` (the
   help viewer, then its components torn down), its `boot`
   (the activations only), its `initialise` (its info, its `howtos`
@@ -23,7 +23,7 @@ then against the packages, read from the sources.
   package provides.
 - **What its hooks do**: run with the listed packages' own actions, on a
   minimal execution in memory, its components' deploys and teardowns,
-  and the commands it sends on to its Splectral, stood in for: the boot, the commission (the components before its
+  and the commands it sends on to its SPLectral, stood in for: the boot, the commission (the components before its
   own `initialise`, no registry of its own), stop, shutdown, the
   decommission. Every hook file must have run.
 - **Nothing left closed by forgetting**: every protocol is opened by a

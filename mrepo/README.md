@@ -7,7 +7,7 @@ The workbench's part of the structure: the list of the packages the workbench mr
   container, swarm), this solution last: it fulfils the host's role, the
   local manager.
 - **Its runtime config**: its service state and its hooks, below.
-- **Its components**: the docs mrepo and Splectral, deployed by its
+- **Its components**: the docs mrepo and SPLectral, deployed by its
   commission, below it.
 
 ## Runtime config
@@ -21,12 +21,12 @@ The workbench's part of the structure: the list of the packages the workbench mr
   components deployed, linked in it, `docs`
   (`haiccing/base-component-docs`) and `splectral`
   (`haiccing/base-package-splectral`), each commissioned by its own; then
-  the help viewer in its Splectral, `help` (`haiccing/base-package-service`
-  deployed by Splectral, `splectral/base-component-help-viewer` installed
+  the help viewer in its SPLectral, `help` (`haiccing/base-package-service`
+  deployed by SPLectral, `splectral/base-component-help-viewer` installed
   on it, initialised and started): its help view, reading the docs mrepo
   by its unique URI; then its service initialised and started.
 - **`decommission`**, asked by its teardown: the help viewer torn down
-  from its Splectral, then `splectral`, then `docs`.
+  from its SPLectral, then `splectral`, then `docs`.
 - **At `initialise`**: its setup: its info extracted; the node `howtos`
   made in its `main`, its document `{"kind":"howtos"}`: a namespace, the
   root of the how-tos' unique URIs. An mrepo deployed below it, at

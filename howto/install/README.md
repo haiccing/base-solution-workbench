@@ -1,6 +1,6 @@
 # install
 
-A fresh machine to the workbench: the local manager, its docs mrepo and Splectral in service, by one deploy.
+A fresh machine to the workbench: the local manager, its docs mrepo and SPLectral in service, by one deploy.
 
 Pattern: commission
 
@@ -21,7 +21,7 @@ The script, [steps.haicc](steps.haicc): each line as typed after `haicc`, what i
 ## Notes
 
 - **The host's role**: the workbench is the local manager, its list the
-  haicc component's packages; swarms and their nodes are deployed in it
+  haicc component's packages; swarms and their peers are deployed in it
   as in a host.
 - **Once on an install**: a second one's commission stops at its first
   component, `in the way`: their unique URIs (`local/docs`) are the
